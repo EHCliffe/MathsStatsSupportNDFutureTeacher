@@ -24,7 +24,7 @@ editor: visual
 
 # Plan
 
--   Some experience students might have
+-   Some experiences students might have
 -   Some approaches I've used
 
 # Some experiences students might have
@@ -52,15 +52,6 @@ editor: visual
 -   Word recognition: average range (significantly weak)
 -   Writing speed: average range (relatively weak)
 -   Writing generally legible and coherent
-
-## Ali, a chemist
-
-> "I have a student I don't know how to help ... this involves seeing molecules in 3D and determining their symmetry. She finds this particularly difficult and although we made some progress, she became rather distressed through frustration"
-
--   Working memory and processing speed commensurate with her verbal comprehension and perceptual processing skills
--   No reading difficulties
--   Significantly weak fine motor control
--   Difficulties with co-ordination and spatial awareness
 
 ## Nat, a sports scientist
 
@@ -109,15 +100,11 @@ Dyscalculia screener suggested difficulties with:
 
 ## Concrete: Manipulatives
 
-::: {layout="[[25,75]]" layout-valign="center"}
-![](hexes.jpg){width="20%" fig-alt="A hexagon made out of a magnetic building tool and then transformed into boat configuration"}
-
 ![](lowtech.jpg){width="80%" fig-alt="A collection of low technology manipulatives for maths support"}
-:::
 
 ## Concrete: Visualisation
 
-<iframe scrolling="no" title="Monoclinic system" src="https://www.geogebra.org/material/iframe/id/pVrnRnvN/width/800/height/572/border/888888/smb/false/stb/true/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/false/ctl/false" width="800px" height="572px" style="border:0px;" data-external="1">
+<iframe scrolling="no" title="Set description" src="https://www.geogebra.org/material/iframe/id/Seukb8kB/width/750/height/450/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false" width="850px" height="500px" style="border:0px;" data-external="1"> 
 
 </iframe>
 
@@ -176,7 +163,13 @@ To find <font color="#7200AC">\color{energy}the energy</font> <font color="21874
 
 ![](numbas.png){fig-alt="A question on the Numbas maths e-learning platform"}
 
-## Writing: Effective equation entry
+## Reading comprehension: Self-explanation
+
+![](self-explanation-training.png){fig-alt="Loughborough self-explanation training for maths"}
+
+<https://www.lboro.ac.uk/departments/maths-education/research/mathematical-cognition/self-ex-training/>
+
+## Writing practicalities: Effective equation entry
 
 {{< video http://www.mathcentre.ac.uk/bathmash/Word/Writing%20equations%20in%20Word.mp4 width="800%" >}}
 
