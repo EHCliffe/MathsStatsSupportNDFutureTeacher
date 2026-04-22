@@ -100,15 +100,15 @@ Dyscalculia screener suggested difficulties with:
 
 ## Concrete: Manipulatives
 
-![](lowtech.jpg){width="80%" fig-alt="A collection of low technology manipulatives for maths support"}
+![](lowtech.jpg){fig-alt="A collection of low technology manipulatives for maths support"}
 
 ## Concrete: Visualisation
 
-<iframe scrolling="no" title="Set description" src="https://www.geogebra.org/material/iframe/id/Seukb8kB/width/750/height/450/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false" width="850px" height="500px" style="border:0px;" data-external="1"> 
+<iframe scrolling="no" title="Set description" src="https://www.geogebra.org/material/iframe/id/Seukb8kB/width/750/height/450/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false" width="800px" height="500px" style="border:0px;" data-external="1"> 
 
 </iframe>
 
-\includegraphics{geogebra.png}
+\includegraphics[width=\textwidth]{geogebra.png}
 
 ## Processing: Flexible documents
 
