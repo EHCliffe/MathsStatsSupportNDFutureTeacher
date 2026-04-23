@@ -9,10 +9,10 @@ format:
     theme: default
     logo: MASH University of Bath.png
     html-math-method: mathjax
-  beamer:
-    theme: default
-    logo: MASH University of Bath - tiny.png
-    slide-level: 3
+    css: title-left.css
+    width: 1200
+    margin: 0.05
+    smaller: true
   html: 
     output-file: index.html
     toc: true
@@ -112,9 +112,8 @@ Dyscalculia screener suggested difficulties with:
 
 ## Processing: Flexible documents
 
-![](clearprint.png){fig-alt="Mathematical text in clear print"}
-
-![](webformat.png){width="80%" fig-alt="Mathematical text in web format"}
+![](clearprint.png){width="65%" fig-alt="Mathematical text in clear print"}
+![](webformat.png){width="70%" fig-alt="Mathematical text in web format"}
 
 ## Processing: Structured colour
 
@@ -157,17 +156,31 @@ To find <font color="#7200AC">\color{energy}the energy</font> <font color="21874
 
 ## Structure: Concept mapping
 
+::: {layout="[[1], [1,1]]"}
+  <iframe 
+  class="coggle-frame"
+  width='800' height='275' src='https://embed.coggle.it/diagram/WTWe4DBEwgABWMI3/c225e7705b06eb9c5f57e5f7d1ecfdcbf7a9d3b43315c61eb10da4fce90a5900' frameborder='0' allowfullscreen></iframe>
+  
 ![](conceptmap-hand.jpg){fig-alt="A concept map for analysis one section one"}
+
+![](simpler-map.png){fig-alt="A concept map for logarithms"}
+:::
 
 ## Overlearning: endless examples!
 
-![](numbas.png){fig-alt="A question on the Numbas maths e-learning platform"}
+ <iframe src="exam-11825-maths-support-numeric-fractions/index.html" style="width: 100%; height: 620px"
+scrolling="yes" marginwidth="0" marginheight="0" frameborder="0" vspace="0" hspace="0">
+</iframe>
 
 ## Reading comprehension: Self-explanation
 
 ![](self-explanation-training.png){fig-alt="Loughborough self-explanation training for maths"}
 
 <https://www.lboro.ac.uk/departments/maths-education/research/mathematical-cognition/self-ex-training/>
+
+## Metacognition: Reflecting and capturing
+
+![](proof.png){fig-alt="Captured conversation about structuring approach to proof"}
 
 ## Writing practicalities: Effective equation entry
 

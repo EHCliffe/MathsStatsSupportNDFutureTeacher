@@ -32,6 +32,7 @@
     }
   </style>
   <link rel="stylesheet" href="MathsStatisticsSupportND_files/libs/revealjs/dist/theme/quarto-534cd8e3a96973385dffff3f4709048d.css">
+  <link rel="stylesheet" href="title-left.css">
   <link href="MathsStatisticsSupportND_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="MathsStatisticsSupportND_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="MathsStatisticsSupportND_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -255,8 +256,7 @@ Emma Cliffe
 </section>
 <section id="processing-flexible-documents" class="slide level2">
 <h2>Processing: Flexible documents</h2>
-<p><img data-src="clearprint.png" alt="Mathematical text in clear print"></p>
-<p><img data-src="webformat.png" style="width:80.0%" alt="Mathematical text in web format"></p>
+<p><img data-src="clearprint.png" style="width:65.0%" alt="Mathematical text in clear print"> <img data-src="webformat.png" style="width:70.0%" alt="Mathematical text in web format"></p>
 </section>
 <section id="processing-structured-colour" class="slide level2">
 <h2>Processing: Structured colour</h2>
@@ -287,17 +287,35 @@ e^{\mathrm{i} \color{circle} 2\pi \color{freq}k
 </section>
 <section id="structure-concept-mapping" class="slide level2">
 <h2>Structure: Concept mapping</h2>
-
-<img data-src="conceptmap-hand.jpg" alt="A concept map for analysis one section one" class="r-stretch"></section>
+<div class="quarto-layout-panel" data-layout="[[1], [1,1]]">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: flex-start;">
+<p><iframe class="coggle-frame" width="800" height="275" src="https://embed.coggle.it/diagram/WTWe4DBEwgABWMI3/c225e7705b06eb9c5f57e5f7d1ecfdcbf7a9d3b43315c61eb10da4fce90a5900" frameborder="0" allowfullscreen=""></iframe></p>
+</div>
+</div>
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img data-src="conceptmap-hand.jpg" alt="A concept map for analysis one section one"></p>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img data-src="simpler-map.png" alt="A concept map for logarithms"></p>
+</div>
+</div>
+</div>
+</section>
 <section id="overlearning-endless-examples" class="slide level2">
 <h2>Overlearning: endless examples!</h2>
-
-<img data-src="numbas.png" alt="A question on the Numbas maths e-learning platform" class="r-stretch"></section>
+<p><iframe src="exam-11825-maths-support-numeric-fractions/index.html" style="width: 100%; height: 620px" scrolling="yes" marginwidth="0" marginheight="0" frameborder="0" vspace="0" hspace="0"> </iframe></p>
+</section>
 <section id="reading-comprehension-self-explanation" class="slide level2">
 <h2>Reading comprehension: Self-explanation</h2>
 
 <img data-src="self-explanation-training.png" alt="Loughborough self-explanation training for maths" class="r-stretch"><p><a href="https://www.lboro.ac.uk/departments/maths-education/research/mathematical-cognition/self-ex-training/" class="uri">https://www.lboro.ac.uk/departments/maths-education/research/mathematical-cognition/self-ex-training/</a></p>
 </section>
+<section id="metacognition-reflecting-and-capturing" class="slide level2">
+<h2>Metacognition: Reflecting and capturing</h2>
+
+<img data-src="proof.png" alt="Captured conversation about structuring approach to proof" class="r-stretch"></section>
 <section id="writing-practicalities-effective-equation-entry" class="slide level2">
 <h2>Writing practicalities: Effective equation entry</h2>
 <video id="video_shortcode_videojs_video1" width="800%" class="video-js vjs-default-skin " controls="" preload="auto" data-setup="{}" title=""><source src="http://www.mathcentre.ac.uk/bathmash/Word/Writing%20equations%20in%20Word.mp4"></video>
@@ -347,7 +365,7 @@ e^{\mathrm{i} \color{circle} 2\pi \color{freq}k
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
 'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
-'smaller': false,
+'smaller': true,
  
         // Display controls in the bottom right corner
         controls: false,
@@ -492,12 +510,12 @@ e^{\mathrm{i} \color{circle} 2\pi \color{freq}k
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1200,
 
         height: 700,
 
         // Factor of the display size that should remain empty around the content
-        margin: 0.1,
+        margin: 5.0e-2,
 
         math: {
           mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js',
