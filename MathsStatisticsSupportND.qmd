@@ -3,7 +3,7 @@ title: Maths and statistics support for neurodivergent students
 subtitle: Future Teacher
 author: 
   - name: "Emma Cliffe"
-    affiliations: "Universtiy of Bath"
+    affiliations: "University of Bath"
 format: 
   revealjs:
     theme: default
